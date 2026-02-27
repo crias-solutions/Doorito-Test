@@ -36,7 +36,7 @@ Given the following description of a proposed enhancement:
    - Acceptance Criteria — specific, testable `- [ ]` checklist items
    - Status History — set to Proposed with today's date
 
-6. **Leave `plan.md` as-is.** The template created by `pep-new.sh` already contains the correct structure. Do NOT fill in or modify `plan.md` — it will be completed later during the planning phase (`make claude-pep-plan`).
+6. **Leave `plan.md` as-is.** The template created by `pep-new.sh` already contains the correct structure. Do NOT fill in or modify `plan.md` — it will be completed later during the planning phase (`make opencode-pep-plan`).
 
 7. **Add a row to `PEPs/INDEX.md`** in the table with: PEP number, title, status (Proposed), estimated effort, risk level, and dependencies.
 

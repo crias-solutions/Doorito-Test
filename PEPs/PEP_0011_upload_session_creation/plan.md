@@ -70,7 +70,7 @@
 - [ ] `aikb/conventions.md` — N/A
 - [ ] `aikb/dependencies.md` — N/A
 - [ ] `aikb/specs-roadmap.md` — Update
-- [ ] `CLAUDE.md` — Add upload API URLs to URL structure section
+- [ ] `AGENTS.md` — Add upload API URLs to URL structure section
 
 ## Final Verification
 

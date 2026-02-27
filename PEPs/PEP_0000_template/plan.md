@@ -89,7 +89,7 @@ that don't need changes. This prevents forgotten documentation updates.
 - [ ] `aikb/conventions.md` — _Describe what to add/change, or N/A_
 - [ ] `aikb/dependencies.md` — _Describe what to add/change, or N/A_
 - [ ] `aikb/specs-roadmap.md` — _Describe what to add/change, or N/A_
-- [ ] `CLAUDE.md` — _Describe what to add/change, or N/A_
+- [ ] `AGENTS.md` — _Describe what to add/change, or N/A_
 
 ## Final Verification
 

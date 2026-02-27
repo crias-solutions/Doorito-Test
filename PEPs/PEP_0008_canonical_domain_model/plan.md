@@ -82,7 +82,7 @@
 - [ ] `aikb/conventions.md` — N/A
 - [ ] `aikb/dependencies.md` — N/A
 - [ ] `aikb/specs-roadmap.md` — Update with portal domain model status
-- [ ] `CLAUDE.md` — Add portal app to architecture section
+- [ ] `AGENTS.md` — Add portal app to architecture section
 
 ## Final Verification
 

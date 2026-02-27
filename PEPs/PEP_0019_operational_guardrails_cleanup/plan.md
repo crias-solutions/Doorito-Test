@@ -79,7 +79,7 @@
 - [ ] `aikb/conventions.md` — Add structured logging conventions
 - [ ] `aikb/dependencies.md` — N/A
 - [ ] `aikb/specs-roadmap.md` — Update
-- [ ] `CLAUDE.md` — Add portal settings documentation, health endpoints
+- [ ] `AGENTS.md` — Add portal settings documentation, health endpoints
 
 ## Final Verification
 

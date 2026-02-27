@@ -79,7 +79,7 @@
 - [ ] `aikb/conventions.md` — N/A
 - [ ] `aikb/dependencies.md` — N/A
 - [ ] `aikb/specs-roadmap.md` — Update
-- [ ] `CLAUDE.md` — Add runner endpoint configuration, update Celery section
+- [ ] `AGENTS.md` — Add runner endpoint configuration, update Celery section
 
 ## Final Verification
 

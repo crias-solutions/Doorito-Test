@@ -72,7 +72,7 @@
 - [ ] `aikb/conventions.md` — N/A
 - [ ] `aikb/dependencies.md` — N/A
 - [ ] `aikb/specs-roadmap.md` — Update
-- [ ] `CLAUDE.md` — Update URL structure
+- [ ] `AGENTS.md` — Update URL structure
 
 ## Final Verification
 

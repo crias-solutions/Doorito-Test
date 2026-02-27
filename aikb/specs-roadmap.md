@@ -8,13 +8,13 @@ The project is a **clean skeleton** -- no feature specifications exist and no ro
 
 All future feature development should use the **PEP (Project Enhancement Proposal)** workflow:
 
-1. `make claude-pep-draft DESC="description"` -- Create a new PEP
-2. `make claude-pep-research PEP=NNNN` -- Research the codebase
-3. `make claude-pep-plan PEP=NNNN` -- Refine the implementation plan
-4. `make claude-pep-implement PEP=NNNN` -- Execute the plan
-5. `make claude-pep-finalize PEP=NNNN` -- Update aikb, LATEST.md, cleanup
+1. `make opencode-pep-draft DESC="description"` -- Create a new PEP
+2. `make opencode-pep-research PEP=NNNN` -- Research the codebase
+3. `make opencode-pep-plan PEP=NNNN` -- Refine the implementation plan
+4. `make opencode-pep-implement PEP=NNNN` -- Execute the plan
+5. `make opencode-pep-finalize PEP=NNNN` -- Update aikb, LATEST.md, cleanup
 
-See `PEPs/ABOUT.md` for full PEP documentation and `CLAUDE.md` for the PEP lifecycle.
+See `PEPs/ABOUT.md` for full PEP documentation and `AGENTS.md` for the PEP lifecycle.
 
 ## What's Ready
 

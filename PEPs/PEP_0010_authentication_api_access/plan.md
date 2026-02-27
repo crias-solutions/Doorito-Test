@@ -70,7 +70,7 @@
 - [ ] `aikb/conventions.md` — N/A
 - [ ] `aikb/dependencies.md` — N/A
 - [ ] `aikb/specs-roadmap.md` — Update
-- [ ] `CLAUDE.md` — Document API authentication
+- [ ] `AGENTS.md` — Document API authentication
 
 ## Final Verification
 

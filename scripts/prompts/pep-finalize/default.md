@@ -20,7 +20,7 @@ Run final verification, update documentation, and close out the PEP.
    - Even entries marked "N/A" — verify the N/A is correct given the implementation
    - Check off each entry as completed
 
-4. **Update `CLAUDE.md`** if the implementation changed:
+4. **Update `AGENTS.md`** if the implementation changed:
    - Architecture or app structure
    - Development commands
    - Key dependencies
@@ -48,7 +48,7 @@ Run final verification, update documentation, and close out the PEP.
 
 - Use the exact entry format from existing `PEPs/IMPLEMENTED/LATEST.md` entries
 - aikb updates should be specific and accurate, not boilerplate
-- CLAUDE.md updates should only change sections affected by the implementation
+- AGENTS.md updates should only change sections affected by the implementation
 
 ## Constraints
 

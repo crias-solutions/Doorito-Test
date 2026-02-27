@@ -36,7 +36,7 @@ Work through the implementation steps sequentially, checking them off as complet
 
 ## Quality Expectations
 
-- Follow all coding conventions from CLAUDE.md and `aikb/conventions.md`
+- Follow all coding conventions from AGENTS.md and `aikb/conventions.md`
 - Run verification commands after each step — do not skip them
 - Write clean, production-quality code
 - Do not add features beyond what the plan specifies

@@ -69,7 +69,7 @@
 - [ ] `aikb/conventions.md` — N/A
 - [ ] `aikb/dependencies.md` — Add boto3 if new
 - [ ] `aikb/specs-roadmap.md` — Update
-- [ ] `CLAUDE.md` — Add storage configuration section
+- [ ] `AGENTS.md` — Add storage configuration section
 
 ## Final Verification
 

@@ -309,7 +309,7 @@ This PEP is fully rollback-safe:
 - [ ] `aikb/dependencies.md` — Add `django-storages[s3]` and `boto3` (transitive) to the Production Dependencies table under a new "Cloud Storage" section. Version: `>=1.14`. Purpose: S3-compatible media file storage backend.
 - [ ] `aikb/deployment.md` — Add S3 environment variables to the §Environment Variables table: `AWS_STORAGE_BUCKET_NAME`, `AWS_S3_ENDPOINT_URL`, `AWS_S3_REGION_NAME`, `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `AWS_QUERYSTRING_AUTH`, `AWS_QUERYSTRING_EXPIRE`. Add note that S3 is only used in Production configuration.
 - [ ] `aikb/specs-roadmap.md` — Move "S3 / cloud storage for media files" from "What's Not Built Yet" to "What's Ready" (as "S3 media storage (Production)").
-- [ ] `CLAUDE.md` — Update §Storage Configuration section to document the dual-backend setup. Add S3 env vars to the §Environment Variables implicit list. Update §File Upload Settings to mention that `UploadFile.file` URL generation depends on the storage backend.
+- [ ] `AGENTS.md` — Update §Storage Configuration section to document the dual-backend setup. Add S3 env vars to the §Environment Variables implicit list. Update §File Upload Settings to mention that `UploadFile.file` URL generation depends on the storage backend.
 
 ## Final Verification
 

@@ -65,7 +65,7 @@
 - [ ] `aikb/conventions.md` — Add event schema evolution rules
 - [ ] `aikb/dependencies.md` — Add jsonschema if used for validation
 - [ ] `aikb/specs-roadmap.md` — Update
-- [ ] `CLAUDE.md` — N/A
+- [ ] `AGENTS.md` — N/A
 
 ## Final Verification
 

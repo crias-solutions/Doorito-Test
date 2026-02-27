@@ -123,5 +123,5 @@
 
 ### Thread: Plan.md is still the template — needs planning phase
 - **Raised**: 2026-02-27
-- **Context**: The `plan.md` file contains only the template placeholders (context files, implementation steps, testing, rollback, aikb impact map, etc.) — none of the sections are filled in. The summary and research are detailed and complete, but there is no actionable implementation plan. The PEP workflow requires `make claude-pep-plan PEP=0007` to generate the plan from the research, followed by `make claude-pep-todo PEP=0007` to break it into granular steps.
-- **Status**: Blocked — plan.md must be completed before implementation can begin. Run `make claude-pep-plan PEP=0007` to generate the implementation plan from the research findings and resolved discussions.
+- **Context**: The `plan.md` file contains only the template placeholders (context files, implementation steps, testing, rollback, aikb impact map, etc.) — none of the sections are filled in. The summary and research are detailed and complete, but there is no actionable implementation plan. The PEP workflow requires `make opencode-pep-plan PEP=0007` to generate the plan from the research, followed by `make opencode-pep-todo PEP=0007` to break it into granular steps.
+- **Status**: Blocked — plan.md must be completed before implementation can begin. Run `make opencode-pep-plan PEP=0007` to generate the implementation plan from the research findings and resolved discussions.

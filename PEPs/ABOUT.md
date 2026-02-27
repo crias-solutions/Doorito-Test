@@ -214,7 +214,7 @@ When a PEP reaches the **Implemented** status, the following steps are **mandato
 
 ### 1. Update Documentation
 - **`aikb/` files** — Follow the aikb impact map in the plan file. Update all relevant AI knowledge base files to reflect the new or changed functionality.
-- **`CLAUDE.md`** — Update project-level documentation if the PEP changes the architecture, commands, dependencies, or conventions.
+- **`AGENTS.md`** — Update project-level documentation if the PEP changes the architecture, commands, dependencies, or conventions.
 
 ### 2. Record in Implemented Log
 - **`PEPs/IMPLEMENTED/LATEST.md`** — Add an entry with the PEP number, title, implementation date, git commit hash(es), and a brief summary. Keep only the latest 10 entries; archive older ones to `PAST_YYYYMMDD.md` (date of archival).
@@ -227,9 +227,9 @@ When a PEP reaches the **Implemented** status, the following steps are **mandato
 - The full PEP content is preserved in **git history** and can always be retrieved.
 - The **`IMPLEMENTED/LATEST.md`** file provides a quick reference without cluttering the directory.
 
-## How to Use PEPs with Claude Code
+## How to Use PEPs with Big Pickle AI Assistant
 
-When working with Claude Code (or any AI agent), PEPs provide structured context:
+When working with Big Pickle AI Assistant (or any AI agent), PEPs provide structured context:
 
 ### Proposing a new enhancement:
 > "Create a new PEP for adding API rate limiting. Use the PEP template in PEPs/."
@@ -254,7 +254,7 @@ The agent should:
 7. Create/append to `journal.md` if the session spans multiple sittings
 8. After code changes are complete:
    - Follow the aikb impact map in the plan
-   - Update `CLAUDE.md` if needed
+   - Update `AGENTS.md` if needed
    - Run the final verification checks in the plan
    - Add an entry to `PEPs/IMPLEMENTED/LATEST.md` with commit hash(es) and summary
    - Remove the PEP's row from `PEPs/INDEX.md`

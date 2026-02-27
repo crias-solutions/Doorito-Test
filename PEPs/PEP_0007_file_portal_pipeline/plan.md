@@ -1069,7 +1069,7 @@ This PEP is rollback-safe with the following steps:
 - [ ] `aikb/conventions.md` — N/A (no new conventions introduced; follows existing patterns)
 - [ ] `aikb/dependencies.md` — Add `httpx` to Production Dependencies table: version `>=0.27`, purpose "HTTP client for webhook delivery". Note transitive deps (`httpcore`, `certifi`, `idna`, `sniffio`, `anyio`, `h11`).
 - [ ] `aikb/specs-roadmap.md` — Move "upload UI" and "webhook delivery" from "What's Not Built Yet" to "What's Ready". Add "file portal pipeline (upload → webhook → pre-expiry notification)".
-- [ ] `CLAUDE.md` — Add `FILE_UPLOAD_EXPIRY_NOTIFY_HOURS` to File Upload Settings table. Add `/app/upload/` to URL Structure section. Update Background Task Infrastructure to mention `notify_expiring_files_task`. Add `WebhookEndpoint` to the common app description in Django App Structure table.
+- [ ] `AGENTS.md` — Add `FILE_UPLOAD_EXPIRY_NOTIFY_HOURS` to File Upload Settings table. Add `/app/upload/` to URL Structure section. Update Background Task Infrastructure to mention `notify_expiring_files_task`. Add `WebhookEndpoint` to the common app description in Django App Structure table.
 
 ## Final Verification
 

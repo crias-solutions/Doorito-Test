@@ -1,6 +1,6 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to Big Pickle AI Assistant (opencode.ai) when working with code in this repository.
 
 ## Project Overview
 
@@ -48,7 +48,7 @@ Each PEP is a directory `PEPs/PEP_NNNN_<title>/` with 2 required + 3 optional fi
 
 ### Creating a PEP
 
-**Automated (recommended):** `make claude-pep-draft DESC="description of the enhancement"` — Claude infers a title, creates the PEP directory, fills in summary.md and plan.md, and adds the INDEX.md row.
+**Automated (recommended):** `make opencode-pep-draft DESC="description of the enhancement"` — Big Pickle infers a title, creates the PEP directory, fills in summary.md and plan.md, and adds the INDEX.md row.
 
 **Manual:**
 1. Check `PEPs/INDEX.md` for the next available number (or use `make pep-new TITLE=name`)
@@ -62,16 +62,16 @@ Each PEP is a directory `PEPs/PEP_NNNN_<title>/` with 2 required + 3 optional fi
 
 ### Implementing a PEP
 
-**Automated workflow** (each step is a `make claude-pep-*` command):
-1. `make claude-pep-draft DESC="..."` — Create the PEP
-2. `make claude-pep-research PEP=NNNN` — Deep codebase exploration → research.md
-3. `make claude-pep-plan PEP=NNNN` — Refine plan with codebase-grounded analysis
-4. `make claude-pep-discuss PEP=NNNN` — Resolve open questions → discussions.md
-5. `make claude-pep-todo PEP=NNNN` — Break plan into granular checklist
-6. `make claude-pep-preflight PEP=NNNN` — Validate plan against current codebase
-7. `make claude-pep-implement PEP=NNNN` — Execute plan steps (repeatable across sessions)
-8. `make claude-pep-review PEP=NNNN` — Review and resolve `<!-- REVIEW: ... -->` inline notes (run anytime)
-9. `make claude-pep-finalize PEP=NNNN` — aikb updates, LATEST.md entry, cleanup
+**Automated workflow** (each step is a `make opencode-pep-*` command):
+1. `make opencode-pep-draft DESC="..."` — Create the PEP
+2. `make opencode-pep-research PEP=NNNN` — Deep codebase exploration → research.md
+3. `make opencode-pep-plan PEP=NNNN` — Refine plan with codebase-grounded analysis
+4. `make opencode-pep-discuss PEP=NNNN` — Resolve open questions → discussions.md
+5. `make opencode-pep-todo PEP=NNNN` — Break plan into granular checklist
+6. `make opencode-pep-preflight PEP=NNNN` — Validate plan against current codebase
+7. `make opencode-pep-implement PEP=NNNN` — Execute plan steps (repeatable across sessions)
+8. `make opencode-pep-review PEP=NNNN` — Review and resolve `<!-- REVIEW: ... -->` inline notes (run anytime)
+9. `make opencode-pep-finalize PEP=NNNN` — aikb updates, LATEST.md entry, cleanup
 
 **Manual:**
 1. Read the **context files** listed in the plan before writing any code
@@ -88,7 +88,7 @@ Each PEP is a directory `PEPs/PEP_NNNN_<title>/` with 2 required + 3 optional fi
 ### When a PEP Is Implemented
 After all code changes are complete, these steps are **mandatory**:
 1. **Follow the aikb impact map** in the plan — update all listed `aikb/` files
-2. **Update `CLAUDE.md`** — If architecture, commands, dependencies, or conventions changed
+2. **Update `AGENTS.md`** — If architecture, commands, dependencies, or conventions changed
 3. **Run final verification** — Execute acceptance, integration, and regression checks from the plan
 4. **Add entry to `PEPs/IMPLEMENTED/LATEST.md`** — Record PEP number, git commit(s), and brief summary. Keep only the latest 10 entries; archive older ones to `IMPLEMENTED/PAST_YYYYMMDD.md`
 5. **Update `PEPs/INDEX.md`** — Remove the PEP's row
@@ -98,9 +98,9 @@ See `PEPs/ABOUT.md` for full documentation on conventions and usage.
 
 ## Development Commands
 
-### Running manage.py Commands (Claude Code)
+### Running manage.py Commands (Big Pickle AI Assistant)
 
-This project uses django-configurations, which requires specific environment variables. Claude Code must use this pattern for all manage.py commands:
+This project uses django-configurations, which requires specific environment variables. Big Pickle AI Assistant must use this pattern for all manage.py commands:
 
 ```bash
 source ~/.virtualenvs/inventlily-d22a143/bin/activate && DJANGO_SETTINGS_MODULE=boot.settings DJANGO_CONFIGURATION=Dev python manage.py <command>
@@ -123,22 +123,22 @@ source ~/.virtualenvs/inventlily-d22a143/bin/activate && DJANGO_SETTINGS_MODULE=
 
 ### Makefile Targets
 
-The project includes a `Makefile` that wraps common commands. Human developers should use `make <target>` directly. Claude Code should continue using the explicit `source ... && DJANGO_SETTINGS_MODULE=... python manage.py` pattern above (since `make` doesn't activate the virtualenv).
+The project includes a `Makefile` that wraps common commands. Human developers should use `make <target>` directly. Big Pickle AI Assistant should continue using the explicit `source ... && DJANGO_SETTINGS_MODULE=... python manage.py` pattern above (since `make` doesn't activate the virtualenv).
 
 Key targets: `make help`, `make install`, `make migrate`, `make makemigrations`, `make run`, `make server`, `make shell`, `make test`, `make lint`, `make format`, `make check`, `make superuser`, `make clean`, `make tailwind-install`, `make css`, `make css-watch`, `make docker-up`, `make docker-down`, `make docker-logs`, `make docker-shell`, `make pep-new TITLE=name`, `make pep-complete PEP=NNNN`, `make pep-archive`.
 
-Claude PEP workflow targets (invoke `claude -p` with structured prompts):
-- `make claude-pep-draft DESC="description"` — Draft a new PEP (Claude infers title, runs pep-new.sh, fills summary and plan)
-- `make claude-pep-research PEP=NNNN` — Research codebase for a PEP (creates research.md)
-- `make claude-pep-plan PEP=NNNN` — Refine PEP plan with deep codebase analysis
-- `make claude-pep-discuss PEP=NNNN` — Resolve open questions (creates/updates discussions.md)
-- `make claude-pep-todo PEP=NNNN` — Add detailed todo checklist to plan.md
-- `make claude-pep-preflight PEP=NNNN` — Preflight check plan against codebase (ready/not-ready verdict)
-- `make claude-pep-implement PEP=NNNN` — Implement unchecked plan steps (updates journal.md)
-- `make claude-pep-review PEP=NNNN` — Review and resolve `<!-- REVIEW: ... -->` inline notes
-- `make claude-pep-finalize PEP=NNNN` — Finalize PEP (aikb updates, LATEST.md entry, cleanup)
+Big Pickle PEP workflow targets (invoke `opencode` with structured prompts):
+- `make opencode-pep-draft DESC="description"` — Draft a new PEP (Big Pickle infers title, runs pep-new.sh, fills summary and plan)
+- `make opencode-pep-research PEP=NNNN` — Research codebase for a PEP (creates research.md)
+- `make opencode-pep-plan PEP=NNNN` — Refine PEP plan with deep codebase analysis
+- `make opencode-pep-discuss PEP=NNNN` — Resolve open questions (creates/updates discussions.md)
+- `make opencode-pep-todo PEP=NNNN` — Add detailed todo checklist to plan.md
+- `make opencode-pep-preflight PEP=NNNN` — Preflight check plan against codebase (ready/not-ready verdict)
+- `make opencode-pep-implement PEP=NNNN` — Implement unchecked plan steps (updates journal.md)
+- `make opencode-pep-review PEP=NNNN` — Review and resolve `<!-- REVIEW: ... -->` inline notes
+- `make opencode-pep-finalize PEP=NNNN` — Finalize PEP (aikb updates, LATEST.md entry, cleanup)
 
-All claude-pep targets support `PROMPT=variant` to select alternative prompt files (default: `default`). Prompt files live in `scripts/prompts/pep-<command>/<variant>.md`.
+All opencode-pep targets support `PROMPT=variant` to select alternative prompt files (default: `default`). Prompt files live in `scripts/prompts/pep-<command>/<variant>.md`.
 
 ### Manual Development Setup
 
